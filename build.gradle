@@ -1,4 +1,8 @@
-allprojects {
+plugins {
+    id 'com.android.application' version '8.4.2' apply false
+}
+
+subprojects {
     configurations.all {
         resolutionStrategy {
             force 'org.jetbrains.kotlin:kotlin-stdlib:1.8.22'
